@@ -3313,3 +3313,9 @@ https://www.youtube.com/watch?v=zwi5b5xSsKA , "do more with less"
 27
 
 https://gist.github.com/geohot/8a91117a3c01d83893266affeee4e073 , it's beautiful
+
+## 2026-11
+
+14
+
+https://x.com/mitchellh/status/2120221244478083249 , how to teamwork and how to git
