@@ -3319,3 +3319,7 @@ https://gist.github.com/geohot/8a91117a3c01d83893266affeee4e073 , it's beautiful
 14
 
 https://x.com/mitchellh/status/2120221244478083249 , how to teamwork and how to git
+
+30
+
+https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code , "2fa at home" is really really a great idea
